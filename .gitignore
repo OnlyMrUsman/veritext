@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+artifacts/checkpoints/
+artifacts/veritext-model/
+*.safetensors
+*.bin
+*.pt
+.cache/
+.DS_Store

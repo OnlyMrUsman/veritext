@@ -1,0 +1,15 @@
+transformers>=4.44
+datasets>=2.20
+accelerate>=0.33
+scikit-learn>=1.4
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+wordcloud>=1.9
+shap>=0.45
+gradio>=4.44
+plotly>=5.22
+tqdm>=4.66
+ipywidgets>=8.1
+jupyterlab>=4.0
